@@ -1,0 +1,3 @@
+PySide6>=6.6.0
+# Gerçek ELM327 USB V1.5 kablosu bağlandığında kurun:
+pyserial>=3.5
